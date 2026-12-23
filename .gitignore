@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# IDE
+.idea/
+
+# Audio and datasets
+data/
+*.wav
+*.flac
+*.mp3
+*.zip
+
+# Generated files
+outputs/
+models/
